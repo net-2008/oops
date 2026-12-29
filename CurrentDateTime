@@ -1,0 +1,16 @@
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+
+public class CurrentDateTime {
+   public static void main(String[] args) {
+      // 1. Grab the current date and time from your computer's clock
+      LocalDateTime now = LocalDateTime.now();
+
+      // 2. Define a readable format (e.g., 29-12-2026 10:19:00 AM)
+      DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd-MM-yyyy hh:mm:ss a");
+
+      // 3. Apply the format and print the result
+      String formattedDateTime = now.format(formatter);
+      System.out.println("Current Date and Time: " + formattedDateTime);
+   }
+}
